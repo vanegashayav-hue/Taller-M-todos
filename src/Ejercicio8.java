@@ -1,4 +1,5 @@
 import javax.swing.*;
+
 public class Ejercicio8 {
     static int[] generarTablaMultiplicar(int n) {
         int[] tabla = new int[10];
