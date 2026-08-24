@@ -1,4 +1,5 @@
 import javax.swing.*;
+
 public class Ejercicio6 {
     static class Estudiante {
         double nota;
