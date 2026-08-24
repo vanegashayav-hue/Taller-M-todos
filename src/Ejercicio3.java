@@ -1,4 +1,5 @@
 import javax.swing.*;
+
 public class Ejercicio3 {
     public static double calcularAreaRectangulo(double base, double altura) {
         return base * altura;
