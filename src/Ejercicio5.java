@@ -1,4 +1,5 @@
 import javax.swing.*;
+
 public class Ejercicio5 {
     static double calcularPromedio(double a, double b) {
         return (a + b) / 2;
