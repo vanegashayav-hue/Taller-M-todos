@@ -1,4 +1,5 @@
 import javax.swing.*;
+
 public class Ejercicio7 {
     static double calcularPromedioClase(double[] notas) {
         return (notas[0] + notas[1] + notas[2]) / 3;
