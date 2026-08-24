@@ -1,5 +1,6 @@
 import javax.swing.*;
 import java.util.ArrayList;
+
 public class Ejercicio10 {
     static class Producto {
         String nombre;
