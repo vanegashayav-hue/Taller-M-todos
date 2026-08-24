@@ -1,4 +1,5 @@
 import javax.swing.*;
+
 public class Ejercicio1 {
     public static void mostrarBienvenida() {
             JOptionPane.showMessageDialog(null, "Bienvenido al instituto");
